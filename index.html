@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shahlo uchun — Tanishuv kunimiz muborak!</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--pink:#ff9bd4;--rose:#ff4fae;--cream:#fff0f8}
+body{font-family:Poppins,sans-serif;color:#fff;background:#120b25;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 20% 10%,#67285f 0,transparent 45%),radial-gradient(ellipse at 80% 80%,#39205e 0,transparent 50%),linear-gradient(145deg,#130b27,#241037 55%,#10091f)}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#ffb5e4 1px,transparent 1.5px);background-size:73px 73px,113px 113px;background-position:0 0,30px 45px;opacity:.4;animation:stars 35s linear infinite}
+@keyframes stars{to{background-position:250px 300px,-200px 180px}}
+#welcome{position:fixed;inset:0;z-index:10;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(circle at center,#542052 0,#21102f 50%,#10091f 100%);transition:opacity .9s}
+.welcome-card{max-width:600px;animation:rise 1s both}
+.logo-heart{font-size:76px;filter:drop-shadow(0 0 22px #ff55b7);animation:pulse 1.5s infinite}
+h1,h2,.serif{font-family:"Playfair Display",serif}
+#welcome h1{font-size:clamp(2.8rem,9vw,5.6rem);color:#ffd0ec;text-shadow:0 0 16px #ff54bd,0 0 42px #d82e9c;margin:16px 0}
+#welcome p{color:#f6d9ed;margin:0 0 25px}
+button{border:1px solid #ffd0ed;border-radius:99px;padding:15px 34px;color:#fff;background:linear-gradient(110deg,#ed429f,#963bca);font:600 1rem Poppins;cursor:pointer;box-shadow:0 0 28px #ed429f88;transition:.25s}
+button:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 0 40px #ff4fae}
+.tap-hint{margin-top:18px;color:#ffc8e8;font-size:.85rem;animation:blink 1.4s infinite}
+main{max-width:900px;margin:auto;padding:28px 20px 60px;animation:rise .9s both}
+.hidden{display:none!important}
+.hero{text-align:center;padding:65px 0 40px}
+.hero .emoji{font-size:68px;animation:pulse 1.6s infinite;filter:drop-shadow(0 0 20px #ff5eb8)}
+.hero h1{font-size:clamp(2.5rem,8vw,5.2rem);line-height:1.12;margin:20px 0;color:#ffd0eb;text-shadow:0 0 28px #ff4eae66}
+.hero h1 span{color:white}
+.hero p{color:#f2d7ea;font-size:1.05rem}
+.rule{width:110px;height:3px;background:#ff9bd4;box-shadow:0 0 18px #ff65bc;margin:28px auto;border-radius:9px}
+.section-title{text-align:center;color:#ffc4e6;font-size:clamp(1.7rem,5vw,2.5rem);margin:20px 0 28px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fact{padding:23px 20px;text-align:center;border:1px solid #ffb0df45;border-radius:22px;background:linear-gradient(145deg,#ffffff14,#ffffff08);backdrop-filter:blur(10px);box-shadow:0 12px 35px #0002;transition:transform .3s,border-color .3s,box-shadow .3s;animation:rise .7s both}
+.fact:hover{transform:translateY(-7px);border-color:#ff9bd4;box-shadow:0 12px 32px #ff4fae30}
+.fact .icon{font-size:2.2rem}
+.fact h3{color:#ffb9df;margin:10px 0 7px;font-size:1.05rem}
+.fact p{line-height:1.7;color:#fff}
+.fact.wide{grid-column:1/-1;background:linear-gradient(120deg,#9c3975aa,#59317aaa);border-color:#ff9bd477}
+.note{margin:60px auto 0;text-align:center;max-width:740px;padding:35px 26px;border-radius:28px;border:1px solid #ffb5e477;background:linear-gradient(135deg,#7a2b68aa,#39204faa);box-shadow:0 0 45px #ff4fae20}
+.note .heart{font-size:3.5rem;animation:pulse 1.5s infinite}
+.note h2{color:#ffd0eb;font-size:2rem;margin:12px 0}
+.note p{line-height:1.9;color:#fff0f8}
+.note .sign{font:700 1.8rem "Playfair Display",serif;color:#ffc1e4;margin-top:22px}
+footer{text-align:center;color:#ffc3e4;padding:32px 10px 5px;font-size:.9rem}
+.floaties{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:3}
+.floaties span{position:absolute;bottom:-40px;animation:float linear forwards;opacity:.9}
+@keyframes pulse{50%{transform:scale(1.13)}}
+@keyframes blink{50%{opacity:.45}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes float{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
+@media(max-width:600px){main{padding-inline:15px}.facts{grid-template-columns:1fr}.fact.wide{grid-column:auto}.hero{padding-top:48px}.note{padding:28px 20px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<section id="welcome">
+ <div class="welcome-card">
+  <div class="logo-heart">💗</div>
+  <h1>Tanishuv kuni</h1>
+  <p>Bu kichkina, chiroyli sahifa sen uchun tayyorlandi…</p>
+  <button id="openBtn">Ochish ❤️</button>
+  <div class="tap-hint">✨ Ustiga bos ✨</div>
+ </div>
+</section>
+<main id="content" class="hidden">
+ <div class="floaties" id="floaties"></div>
+ <section class="hero">
+  <div class="emoji">💖</div>
+  <h1>Tanishuv kunimiz<br><span>muborak bo‘lsin!</span></h1>
+  <p>Bu kun men uchun alohida va unutilmas.</p>
+  <div class="rule"></div>
+ </section>
+ <section>
+  <h2 class="section-title">🌸 Shahlo haqida men bilgan faktlar 🌸</h2>
+  <div class="facts">
+   <article class="fact"><div class="icon">👑</div><h3>Ismi</h3><p>Shahlo</p></article>
+   <article class="fact"><div class="icon">🎂</div><h3>Yoshi</h3><p>15 yoshda</p></article>
+   <article class="fact"><div class="icon">🏙️</div><h3>Uyi</h3><p>Toshkent shahrida.</p></article>
+   <article class="fact"><div class="icon">🌷</div><h3>Andijon</h3><p>Andijonda ham uylari bor.</p></article>
+   <article class="fact wide"><div class="icon">🚆</div><h3>Dadasi haqida</h3><p>Dadasi poyezdda ishlaydi.</p></article>
+   <article class="fact wide"><div class="icon">✨</div><h3>Intizorlik bilan kutilayotgan kun</h3><p>Agar onasi ruxsat bersa, kelayotgan juma kuni Andijonga qadam ranjida qiladi.</p></article>
+  </div>
+ </section>
+ <section class="note">
+  <div class="heart">❤️</div>
+  <h2>Mashrabjonning tilagi</h2>
+  <p>Mashrabjon bu kunni intizorlik bilan kutmoqda. Umid qilamanki, bu uchrashuv chiroyli xotiralarga boy bo‘ladi.</p>
+  <p style="margin-top:18px;color:#ffd0eb">Shahlo, tanishuv kunimiz muborak! 💗</p>
+  <div class="sign">— Mashrabjon</div>
+ </section>
+ <footer>❤️ Maxsus Shahlo uchun ❤️</footer>
+</main>
+<script>
+const openBtn=document.getElementById('openBtn');
+openBtn.addEventListener('click',()=>{
+ const welcome=document.getElementById('welcome');
+ welcome.style.opacity='0';
+ setTimeout(()=>{
+  welcome.classList.add('hidden');
+  document.getElementById('content').classList.remove('hidden');
+  window.scrollTo({top:0,behavior:'smooth'});
+  setInterval(()=>{
+   const el=document.createElement('span');
+   el.textContent=['💗','💕','❤️','✨','🌸'][Math.floor(Math.random()*5)];
+   el.style.left=Math.random()*100+'vw';
+   el.style.fontSize=(16+Math.random()*22)+'px';
+   el.style.animationDuration=(5+Math.random()*5)+'s';
+   document.getElementById('floaties').appendChild(el);
+   setTimeout(()=>el.remove(),10500);
+  },420);
+ },850);
+});
+</script>
+</body>
+</html>
